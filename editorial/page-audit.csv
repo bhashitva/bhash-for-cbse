@@ -1,0 +1,501 @@
+﻿Class,Chapter,Book PDF page,Chapter PDF page,Source,Extracted segments,Bhash labs in chapter,Editorial status
+11,1,1,1,kecs101.pdf,17,,Check omissions and wording
+11,1,2,2,kecs101.pdf,23,,Check omissions and wording
+11,1,3,3,kecs101.pdf,24,,Check omissions and wording
+11,1,4,4,kecs101.pdf,12,,Check omissions and wording
+11,1,5,5,kecs101.pdf,20,,Check omissions and wording
+11,1,6,6,kecs101.pdf,23,,Check omissions and wording
+11,1,7,7,kecs101.pdf,20,,Check omissions and wording
+11,1,8,8,kecs101.pdf,20,,Check omissions and wording
+11,1,9,9,kecs101.pdf,22,,Check omissions and wording
+11,1,10,10,kecs101.pdf,23,,Check omissions and wording
+11,1,11,11,kecs101.pdf,15,,Check omissions and wording
+11,1,12,12,kecs101.pdf,21,,Check omissions and wording
+11,1,13,13,kecs101.pdf,25,,Check omissions and wording
+11,1,14,14,kecs101.pdf,24,,Check omissions and wording
+11,1,15,15,kecs101.pdf,26,,Check omissions and wording
+11,1,16,16,kecs101.pdf,19,,Check omissions and wording
+11,1,17,17,kecs101.pdf,1,,Check omissions and wording
+11,1,18,18,kecs101.pdf,17,,Check omissions and wording
+11,1,19,19,kecs101.pdf,24,,Check omissions and wording
+11,1,20,20,kecs101.pdf,23,,Check omissions and wording
+11,1,21,21,kecs101.pdf,17,,Check omissions and wording
+11,1,22,22,kecs101.pdf,18,,Check omissions and wording
+11,1,23,23,kecs101.pdf,18,,Check omissions and wording
+11,1,24,24,kecs101.pdf,21,,Check omissions and wording
+11,1,25,25,kecs101.pdf,13,,Check omissions and wording
+11,1,26,26,kecs101.pdf,4,,Check omissions and wording
+11,2,27,1,kecs102.pdf,12,11-02-01,Check omissions and wording
+11,2,28,2,kecs102.pdf,21,11-02-01,Check omissions and wording
+11,2,29,3,kecs102.pdf,19,11-02-01,Check omissions and wording
+11,2,30,4,kecs102.pdf,15,11-02-01,Check omissions and wording
+11,2,31,5,kecs102.pdf,19,11-02-01,Check omissions and wording
+11,2,32,6,kecs102.pdf,19,11-02-01,Check omissions and wording
+11,2,33,7,kecs102.pdf,16,11-02-01,Check omissions and wording
+11,2,34,8,kecs102.pdf,30,11-02-01,Check omissions and wording
+11,2,35,9,kecs102.pdf,19,11-02-01,Check omissions and wording
+11,2,36,10,kecs102.pdf,11,11-02-01,Check omissions and wording
+11,2,37,11,kecs102.pdf,19,11-02-01,Check omissions and wording
+11,2,38,12,kecs102.pdf,22,11-02-01,Check omissions and wording
+11,2,39,13,kecs102.pdf,20,11-02-01,Check omissions and wording
+11,2,40,14,kecs102.pdf,18,11-02-01,Check omissions and wording
+11,2,41,15,kecs102.pdf,17,11-02-01,Check omissions and wording
+11,2,42,16,kecs102.pdf,13,11-02-01,Check omissions and wording
+11,2,43,17,kecs102.pdf,19,11-02-01,Check omissions and wording
+11,2,44,18,kecs102.pdf,21,11-02-01,Check omissions and wording
+11,3,45,1,kecs103.pdf,18,,Check omissions and wording
+11,3,46,2,kecs103.pdf,21,,Check omissions and wording
+11,3,47,3,kecs103.pdf,21,,Check omissions and wording
+11,3,48,4,kecs103.pdf,18,,Check omissions and wording
+11,3,49,5,kecs103.pdf,13,,Check omissions and wording
+11,3,50,6,kecs103.pdf,16,,Check omissions and wording
+11,3,51,7,kecs103.pdf,16,,Check omissions and wording
+11,3,52,8,kecs103.pdf,25,,Check omissions and wording
+11,3,53,9,kecs103.pdf,12,,Check omissions and wording
+11,3,54,10,kecs103.pdf,13,,Check omissions and wording
+11,3,55,11,kecs103.pdf,12,,Check omissions and wording
+11,3,56,12,kecs103.pdf,19,,Check omissions and wording
+11,3,57,13,kecs103.pdf,16,,Check omissions and wording
+11,3,58,14,kecs103.pdf,14,,Check omissions and wording
+11,3,59,15,kecs103.pdf,14,,Check omissions and wording
+11,3,60,16,kecs103.pdf,14,,Check omissions and wording
+11,4,61,1,kecs104.pdf,16,11-04-01,Check omissions and wording
+11,4,62,2,kecs104.pdf,24,11-04-01,Check omissions and wording
+11,4,63,3,kecs104.pdf,23,11-04-01,Check omissions and wording
+11,4,64,4,kecs104.pdf,21,11-04-01,Check omissions and wording
+11,4,65,5,kecs104.pdf,19,11-04-01,Check omissions and wording
+11,4,66,6,kecs104.pdf,22,11-04-01,Check omissions and wording
+11,4,67,7,kecs104.pdf,6,11-04-01,Check omissions and wording
+11,4,68,8,kecs104.pdf,12,11-04-01,Check omissions and wording
+11,4,69,9,kecs104.pdf,6,11-04-01,Check omissions and wording
+11,4,70,10,kecs104.pdf,14,11-04-01,Check omissions and wording
+11,4,71,11,kecs104.pdf,19,11-04-01,Check omissions and wording
+11,4,72,12,kecs104.pdf,2,11-04-01,Check omissions and wording
+11,4,73,13,kecs104.pdf,5,11-04-01,Check omissions and wording
+11,4,74,14,kecs104.pdf,3,11-04-01,Check omissions and wording
+11,4,75,15,kecs104.pdf,14,11-04-01,Check omissions and wording
+11,4,76,16,kecs104.pdf,12,11-04-01,Check omissions and wording
+11,4,77,17,kecs104.pdf,25,11-04-01,Check omissions and wording
+11,4,78,18,kecs104.pdf,9,11-04-01,Check omissions and wording
+11,4,79,19,kecs104.pdf,15,11-04-01,Check omissions and wording
+11,4,80,20,kecs104.pdf,19,11-04-01,Check omissions and wording
+11,4,81,21,kecs104.pdf,6,11-04-01,Check omissions and wording
+11,4,82,22,kecs104.pdf,17,11-04-01,Check omissions and wording
+11,4,83,23,kecs104.pdf,22,11-04-01,Check omissions and wording
+11,4,84,24,kecs104.pdf,14,11-04-01,Check omissions and wording
+11,4,85,25,kecs104.pdf,7,11-04-01,Check omissions and wording
+11,4,86,26,kecs104.pdf,0,11-04-01,"Editorial note: १ से १०० तक के पूर्णांक स्वीकार करने की विधि परखें। यदि निचली शर्त संख्या ≥ ० है तो ० भी स्वीकार हो जाएगा। सही सीमा १ ≤ संख्या ≤ १०० है। परीक्षण में −१, ०, १, १०० और १०१ लें।"
+11,5,87,1,kecs105.pdf,2,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,88,2,kecs105.pdf,0,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Editorial note: भाष में देवनागरी पहचानकर्ता और स्पष्ट प्रकार उपयोग किए जा सकते हैं। संकलक स्रोत की जाँच करता है। स्थापना और पहले प्रोग्राम के लिए प्रयोगशाला परिचय और 11-05-01 देखें।
+11,5,89,3,kecs105.pdf,3,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,90,4,kecs105.pdf,2,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,91,5,kecs105.pdf,2,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,92,6,kecs105.pdf,3,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,93,7,kecs105.pdf,5,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,94,8,kecs105.pdf,11,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,95,9,kecs105.pdf,6,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,96,10,kecs105.pdf,10,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,97,11,kecs105.pdf,7,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,98,12,kecs105.pdf,3,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,99,13,kecs105.pdf,9,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,100,14,kecs105.pdf,13,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,101,15,kecs105.pdf,9,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,102,16,kecs105.pdf,7,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,103,17,kecs105.pdf,7,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,104,18,kecs105.pdf,14,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,105,19,kecs105.pdf,15,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,106,20,kecs105.pdf,3,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,107,21,kecs105.pdf,1,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,108,22,kecs105.pdf,13,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,109,23,kecs105.pdf,2,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,110,24,kecs105.pdf,1,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,111,25,kecs105.pdf,0,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Editorial note: पाठ और संख्या के बीच स्वतः रूपांतरण मान लेने से गलती हो सकती है। 11-05-04 में संख्या का स्पष्ट प्रकार बदलें। 11-05-05 में पाठ जोड़ने और गणितीय जोड़ की तुलना करें।
+11,5,112,26,kecs105.pdf,5,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,113,27,kecs105.pdf,18,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,114,28,kecs105.pdf,4,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,115,29,kecs105.pdf,8,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,116,30,kecs105.pdf,6,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,117,31,kecs105.pdf,1,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,118,32,kecs105.pdf,16,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,119,33,kecs105.pdf,12,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,5,120,34,kecs105.pdf,12,11-05-01 11-05-02 11-05-03 11-05-04 11-05-05,Check omissions and wording
+11,6,121,1,kecs106.pdf,4,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,122,2,kecs106.pdf,13,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,123,3,kecs106.pdf,4,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,124,4,kecs106.pdf,0,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Editorial note: दोनों संख्याओं की तुलना करें। बड़ी संख्या से छोटी घटाएँ। बराबर मान दें तो अंतर शून्य है। देखें 11-06-01।
+11,6,125,5,kecs106.pdf,4,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,126,6,kecs106.pdf,1,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,127,7,kecs106.pdf,15,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,128,8,kecs106.pdf,8,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,129,9,kecs106.pdf,1,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,130,10,kecs106.pdf,11,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,131,11,kecs106.pdf,11,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,132,12,kecs106.pdf,5,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,133,13,kecs106.pdf,4,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,134,14,kecs106.pdf,0,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Editorial note: पहले शून्य या ऋणात्मक मान पर रुकें। उससे पहले मिले धनात्मक मान ही जोड़ें। देखें 11-06-06।
+11,6,135,15,kecs106.pdf,4,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,136,16,kecs106.pdf,4,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,137,17,kecs106.pdf,0,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Editorial note: भीतर का लूप हर बाहरी चक्र पर फिर आरंभ करें। अभाज्य संख्याओं के लिए जाँच २ से शुरू करें। देखें 11-06-07 और 11-06-08।
+11,6,138,18,kecs106.pdf,0,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Editorial note: किसी पूर्णांक न का क्रमगुणित निकालने के लिए १ से न तक गुणा करें। ० का क्रमगुणित १ है। देखें 11-06-09।
+11,6,139,19,kecs106.pdf,17,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,140,20,kecs106.pdf,8,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,141,21,kecs106.pdf,12,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,6,142,22,kecs106.pdf,5,11-06-01 11-06-02 11-06-03 11-06-04 11-06-05 11-06-06 11-06-07 11-06-08 11-06-09,Check omissions and wording
+11,7,143,1,kecs107.pdf,11,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,144,2,kecs107.pdf,2,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,145,3,kecs107.pdf,8,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,146,4,kecs107.pdf,12,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,147,5,kecs107.pdf,11,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,148,6,kecs107.pdf,10,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,149,7,kecs107.pdf,2,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,150,8,kecs107.pdf,1,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,151,9,kecs107.pdf,3,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,152,10,kecs107.pdf,0,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Editorial note: पूरा नाम बनाने के लिए पहले और अंतिम नाम के बीच एक खाली स्थान जोड़ें। तर्कों का क्रम बदलकर देखें। प्रयोग 11-07-06।
+11,7,153,11,kecs107.pdf,1,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,154,12,kecs107.pdf,9,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,155,13,kecs107.pdf,2,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,156,14,kecs107.pdf,2,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,157,15,kecs107.pdf,0,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Editorial note: ४५ और ६६ भुजाओं वाले आयत का क्षेत्रफल २९७० और परिमाप २२२ है। दो मान लौटाने के लिए 11-10-03 का अभिलेख अपनाएँ। यातायात संकेत के लिए 11-07-05 देखें।
+11,7,158,16,kecs107.pdf,8,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,159,17,kecs107.pdf,6,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,160,18,kecs107.pdf,2,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,161,19,kecs107.pdf,8,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,162,20,kecs107.pdf,7,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,163,21,kecs107.pdf,12,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,164,22,kecs107.pdf,9,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,165,23,kecs107.pdf,12,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,166,24,kecs107.pdf,2,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,167,25,kecs107.pdf,6,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,168,26,kecs107.pdf,0,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,"Editorial note: जोड़, घटाव, गुणा और भाग को अलग फलनों में रखकर दोबारा उपयोग करें। हर शून्य होने पर अलग संदेश दें। प्रयोग 11-06-02 और 11-07-07 से आरंभ करें।"
+11,7,169,27,kecs107.pdf,15,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,170,28,kecs107.pdf,8,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,171,29,kecs107.pdf,13,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,172,30,kecs107.pdf,20,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,173,31,kecs107.pdf,13,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,7,174,32,kecs107.pdf,3,11-07-01 11-07-02 11-07-03 11-07-04 11-07-05 11-07-06 11-07-07 11-07-08,Check omissions and wording
+11,8,175,1,kecs108.pdf,7,11-08-01 11-08-02 11-08-03,Check omissions and wording
+11,8,176,2,kecs108.pdf,1,11-08-01 11-08-02 11-08-03,Check omissions and wording
+11,8,177,3,kecs108.pdf,6,11-08-01 11-08-02 11-08-03,Check omissions and wording
+11,8,178,4,kecs108.pdf,1,11-08-01 11-08-02 11-08-03,Check omissions and wording
+11,8,179,5,kecs108.pdf,4,11-08-01 11-08-02 11-08-03,Check omissions and wording
+11,8,180,6,kecs108.pdf,5,11-08-01 11-08-02 11-08-03,Check omissions and wording
+11,8,181,7,kecs108.pdf,10,11-08-01 11-08-02 11-08-03,Check omissions and wording
+11,8,182,8,kecs108.pdf,4,11-08-01 11-08-02 11-08-03,Check omissions and wording
+11,8,183,9,kecs108.pdf,6,11-08-01 11-08-02 11-08-03,Check omissions and wording
+11,8,184,10,kecs108.pdf,7,11-08-01 11-08-02 11-08-03,Check omissions and wording
+11,8,185,11,kecs108.pdf,0,11-08-01 11-08-02 11-08-03,Editorial note: किसी चिह्न की आवृत्ति गिनते समय हर स्थान एक बार देखें। फिर चुने स्वरों के बदले तारांकन लगाएँ। प्रयोग 11-08-01 और 11-08-02।
+11,8,186,12,kecs108.pdf,0,11-08-01 11-08-02 11-08-03,Editorial note: उलटे क्रम का पाठ बनाकर मूल से समानता जाँचें। संयुक्ताक्षर और मात्रा वाले शब्दों पर इसके प्रतिबंध देखें। प्रयोग 11-08-03।
+11,8,187,13,kecs108.pdf,2,11-08-01 11-08-02 11-08-03,Check omissions and wording
+11,8,188,14,kecs108.pdf,11,11-08-01 11-08-02 11-08-03,Check omissions and wording
+11,9,189,1,kecs109.pdf,10,11-09-01 11-09-02 11-09-03 11-09-04,Check omissions and wording
+11,9,190,2,kecs109.pdf,4,11-09-01 11-09-02 11-09-03 11-09-04,Check omissions and wording
+11,9,191,3,kecs109.pdf,2,11-09-01 11-09-02 11-09-03 11-09-04,Check omissions and wording
+11,9,192,4,kecs109.pdf,3,11-09-01 11-09-02 11-09-03 11-09-04,Check omissions and wording
+11,9,193,5,kecs109.pdf,5,11-09-01 11-09-02 11-09-03 11-09-04,Check omissions and wording
+11,9,194,6,kecs109.pdf,13,11-09-01 11-09-02 11-09-03 11-09-04,Check omissions and wording
+11,9,195,7,kecs109.pdf,6,11-09-01 11-09-02 11-09-03 11-09-04,Check omissions and wording
+11,9,196,8,kecs109.pdf,2,11-09-01 11-09-02 11-09-03 11-09-04,Check omissions and wording
+11,9,197,9,kecs109.pdf,9,11-09-01 11-09-02 11-09-03 11-09-04,Check omissions and wording
+11,9,198,10,kecs109.pdf,0,11-09-01 11-09-02 11-09-03 11-09-04,Editorial note: सूची के दो संदर्भ एक ही संग्रह तक पहुँच सकते हैं। एक नाम से सदस्य बदलकर दूसरे नाम से पढ़ें। प्रयोग 11-09-01।
+11,9,199,11,kecs109.pdf,4,11-09-01 11-09-02 11-09-03 11-09-04,Check omissions and wording
+11,9,200,12,kecs109.pdf,0,11-09-01 11-09-02 11-09-03 11-09-04,Editorial note: सूची में अंत में जोड़ना और किसी सूचकांक पर डालना अलग क्रियाएँ हैं। बाद वाली क्रिया से आगे के सदस्य खिसकते हैं। प्रयोग 11-09-02।
+11,9,201,13,kecs109.pdf,0,11-09-01 11-09-02 11-09-03 11-09-04,"Editorial note: मेनू में खोज, क्रमबद्धता और बाहर निकलने के विकल्प रखें। हर विकल्प के बाद वर्तमान सूची दिखाएँ। प्रयोग 11-09-04 और कक्षा १२ के अध्याय ५ की सहायता लें।"
+11,9,202,14,kecs109.pdf,0,11-09-01 11-09-02 11-09-03 11-09-04,Editorial note: हटाने से पहले सूचकांक को शून्य से सूची के आकार के एक कम तक जाँचें। खाली सूची पर क्या संदेश देंगे? प्रयोग 11-09-02।
+11,9,203,15,kecs109.pdf,0,11-09-01 11-09-02 11-09-03 11-09-04,Editorial note: सभी अंकों का योग लेकर वैध प्रविष्टियों की संख्या से भाग दें। सूची में चिह्नित मान ढूँढ़ने के लिए हर सदस्य की तुलना करें। प्रयोग 11-09-03 और 11-09-04।
+11,9,204,16,kecs109.pdf,1,11-09-01 11-09-02 11-09-03 11-09-04,Check omissions and wording
+11,9,205,17,kecs109.pdf,3,11-09-01 11-09-02 11-09-03 11-09-04,Check omissions and wording
+11,9,206,18,kecs109.pdf,20,11-09-01 11-09-02 11-09-03 11-09-04,Check omissions and wording
+11,10,207,1,kecs110.pdf,12,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,208,2,kecs110.pdf,6,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,209,3,kecs110.pdf,4,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,210,4,kecs110.pdf,2,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,211,5,kecs110.pdf,6,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,212,6,kecs110.pdf,6,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,213,7,kecs110.pdf,8,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,214,8,kecs110.pdf,0,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Editorial note: दो मान बदलने के लिए पहला मान सुरक्षित रखें। एक फलन से क्षेत्रफल और परिधि लौटाने के लिए नामित अभिलेख बनाएँ। प्रयोग 11-10-02 और 11-10-03।
+11,10,215,9,kecs110.pdf,12,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,216,10,kecs110.pdf,4,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,217,11,kecs110.pdf,5,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,218,12,kecs110.pdf,3,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,219,13,kecs110.pdf,8,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,220,14,kecs110.pdf,3,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,221,15,kecs110.pdf,1,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,222,16,kecs110.pdf,0,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Editorial note: हर चिह्न की गिनती मानचित्र में रखें। फिर अंकों के नामों की सरणी से संख्या के अंक शब्दों में पढ़ें। प्रयोग 11-10-05 और 11-10-06।
+11,10,223,17,kecs110.pdf,14,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,224,18,kecs110.pdf,16,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,225,19,kecs110.pdf,17,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,226,20,kecs110.pdf,15,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,227,21,kecs110.pdf,3,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,10,228,22,kecs110.pdf,5,11-10-01 11-10-02 11-10-03 11-10-04 11-10-05 11-10-06 11-10-07,Check omissions and wording
+11,11,229,1,kecs111.pdf,19,,Check omissions and wording
+11,11,230,2,kecs111.pdf,24,,Check omissions and wording
+11,11,231,3,kecs111.pdf,22,,Check omissions and wording
+11,11,232,4,kecs111.pdf,19,,Check omissions and wording
+11,11,233,5,kecs111.pdf,22,,Check omissions and wording
+11,11,234,6,kecs111.pdf,24,,Check omissions and wording
+11,11,235,7,kecs111.pdf,20,,Check omissions and wording
+11,11,236,8,kecs111.pdf,24,,Check omissions and wording
+11,11,237,9,kecs111.pdf,22,,Check omissions and wording
+11,11,238,10,kecs111.pdf,20,,Check omissions and wording
+11,11,239,11,kecs111.pdf,24,,Check omissions and wording
+11,11,240,12,kecs111.pdf,19,,Check omissions and wording
+11,11,241,13,kecs111.pdf,15,,Check omissions and wording
+11,11,242,14,kecs111.pdf,20,,Check omissions and wording
+11,11,243,15,kecs111.pdf,17,,Check omissions and wording
+11,11,244,16,kecs111.pdf,17,,Check omissions and wording
+11,11,245,17,kecs111.pdf,22,,Check omissions and wording
+11,11,246,18,kecs111.pdf,10,,Check omissions and wording
+11,11,247,19,kecs111.pdf,17,,Check omissions and wording
+11,11,248,20,kecs111.pdf,13,,Check omissions and wording
+11,11,249,21,kecs111.pdf,16,,Check omissions and wording
+11,11,250,22,kecs111.pdf,13,,Check omissions and wording
+11,11,251,23,kecs111.pdf,0,,Editorial note: मूल पुस्तक में नोट्स के लिए रिक्त पृष्ठ।
+11,11,252,24,kecs111.pdf,0,,Editorial note: मूल पुस्तक में नोट्स के लिए रिक्त पृष्ठ।
+12,1,1,1,lecs101.pdf,11,12-01-01 12-01-02,Check omissions and wording
+12,1,2,2,lecs101.pdf,1,12-01-01 12-01-02,Check omissions and wording
+12,1,3,3,lecs101.pdf,11,12-01-01 12-01-02,Check omissions and wording
+12,1,4,4,lecs101.pdf,13,12-01-01 12-01-02,Check omissions and wording
+12,1,5,5,lecs101.pdf,16,12-01-01 12-01-02,Check omissions and wording
+12,1,6,6,lecs101.pdf,3,12-01-01 12-01-02,Check omissions and wording
+12,1,7,7,lecs101.pdf,10,12-01-01 12-01-02,Check omissions and wording
+12,1,8,8,lecs101.pdf,18,12-01-01 12-01-02,Check omissions and wording
+12,1,9,9,lecs101.pdf,7,12-01-01 12-01-02,Check omissions and wording
+12,1,10,10,lecs101.pdf,15,12-01-01 12-01-02,Check omissions and wording
+12,1,11,11,lecs101.pdf,5,12-01-01 12-01-02,Check omissions and wording
+12,1,12,12,lecs101.pdf,10,12-01-01 12-01-02,Check omissions and wording
+12,1,13,13,lecs101.pdf,6,12-01-01 12-01-02,Check omissions and wording
+12,1,14,14,lecs101.pdf,7,12-01-01 12-01-02,Check omissions and wording
+12,1,15,15,lecs101.pdf,10,12-01-01 12-01-02,Check omissions and wording
+12,1,16,16,lecs101.pdf,21,12-01-01 12-01-02,Check omissions and wording
+12,1,17,17,lecs101.pdf,16,12-01-01 12-01-02,Check omissions and wording
+12,1,18,18,lecs101.pdf,6,12-01-01 12-01-02,Check omissions and wording
+12,2,19,1,lecs102.pdf,8,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,20,2,lecs102.pdf,15,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,21,3,lecs102.pdf,11,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,22,4,lecs102.pdf,33,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,23,5,lecs102.pdf,13,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,24,6,lecs102.pdf,20,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,25,7,lecs102.pdf,16,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,26,8,lecs102.pdf,15,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,27,9,lecs102.pdf,8,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,28,10,lecs102.pdf,16,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,29,11,lecs102.pdf,8,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,30,12,lecs102.pdf,6,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,31,13,lecs102.pdf,3,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,32,14,lecs102.pdf,5,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,33,15,lecs102.pdf,10,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,34,16,lecs102.pdf,2,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,35,17,lecs102.pdf,6,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,36,18,lecs102.pdf,19,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,37,19,lecs102.pdf,10,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,2,38,20,lecs102.pdf,9,12-02-01 12-02-02 12-02-03 12-02-04 12-02-05,Check omissions and wording
+12,3,39,1,lecs103.pdf,10,12-03-01 12-03-02 12-03-03,Check omissions and wording
+12,3,40,2,lecs103.pdf,13,12-03-01 12-03-02 12-03-03,Check omissions and wording
+12,3,41,3,lecs103.pdf,27,12-03-01 12-03-02 12-03-03,Check omissions and wording
+12,3,42,4,lecs103.pdf,22,12-03-01 12-03-02 12-03-03,Check omissions and wording
+12,3,43,5,lecs103.pdf,16,12-03-01 12-03-02 12-03-03,Check omissions and wording
+12,3,44,6,lecs103.pdf,3,12-03-01 12-03-02 12-03-03,Check omissions and wording
+12,3,45,7,lecs103.pdf,1,12-03-01 12-03-02 12-03-03,Check omissions and wording
+12,3,46,8,lecs103.pdf,11,12-03-01 12-03-02 12-03-03,Check omissions and wording
+12,3,47,9,lecs103.pdf,23,12-03-01 12-03-02 12-03-03,Check omissions and wording
+12,3,48,10,lecs103.pdf,18,12-03-01 12-03-02 12-03-03,Check omissions and wording
+12,3,49,11,lecs103.pdf,7,12-03-01 12-03-02 12-03-03,Check omissions and wording
+12,3,50,12,lecs103.pdf,10,12-03-01 12-03-02 12-03-03,Check omissions and wording
+12,3,51,13,lecs103.pdf,23,12-03-01 12-03-02 12-03-03,Check omissions and wording
+12,3,52,14,lecs103.pdf,15,12-03-01 12-03-02 12-03-03,Check omissions and wording
+12,4,53,1,lecs104.pdf,11,12-04-01 12-04-02,Check omissions and wording
+12,4,54,2,lecs104.pdf,18,12-04-01 12-04-02,Check omissions and wording
+12,4,55,3,lecs104.pdf,27,12-04-01 12-04-02,Check omissions and wording
+12,4,56,4,lecs104.pdf,18,12-04-01 12-04-02,Check omissions and wording
+12,4,57,5,lecs104.pdf,17,12-04-01 12-04-02,Check omissions and wording
+12,4,58,6,lecs104.pdf,20,12-04-01 12-04-02,Check omissions and wording
+12,4,59,7,lecs104.pdf,10,12-04-01 12-04-02,Check omissions and wording
+12,4,60,8,lecs104.pdf,27,12-04-01 12-04-02,Check omissions and wording
+12,4,61,9,lecs104.pdf,14,12-04-01 12-04-02,Check omissions and wording
+12,4,62,10,lecs104.pdf,21,12-04-01 12-04-02,Check omissions and wording
+12,4,63,11,lecs104.pdf,1,12-04-01 12-04-02,Check omissions and wording
+12,4,64,12,lecs104.pdf,2,12-04-01 12-04-02,Check omissions and wording
+12,4,65,13,lecs104.pdf,22,12-04-01 12-04-02,Check omissions and wording
+12,4,66,14,lecs104.pdf,6,12-04-01 12-04-02,Check omissions and wording
+12,5,67,1,lecs105.pdf,10,12-05-01 12-05-02 12-05-03,Check omissions and wording
+12,5,68,2,lecs105.pdf,25,12-05-01 12-05-02 12-05-03,Check omissions and wording
+12,5,69,3,lecs105.pdf,0,12-05-01 12-05-02 12-05-03,"Editorial note: पहले दौर में [८, ७, १३, १, −९, ४] की पड़ोसी जोड़ियाँ बाएँ से दाएँ जाँचें। अंत में [७, ८, १, −९, ४, १३] मिलता है। प्रयोग 12-05-01 में ये मान रखकर जाँचें।"
+12,5,70,4,lecs105.pdf,8,12-05-01 12-05-02 12-05-03,Check omissions and wording
+12,5,71,5,lecs105.pdf,18,12-05-01 12-05-02 12-05-03,Check omissions and wording
+12,5,72,6,lecs105.pdf,1,12-05-01 12-05-02 12-05-03,Check omissions and wording
+12,5,73,7,lecs105.pdf,7,12-05-01 12-05-02 12-05-03,Check omissions and wording
+12,5,74,8,lecs105.pdf,11,12-05-01 12-05-02 12-05-03,Check omissions and wording
+12,5,75,9,lecs105.pdf,6,12-05-01 12-05-02 12-05-03,Check omissions and wording
+12,5,76,10,lecs105.pdf,8,12-05-01 12-05-02 12-05-03,Check omissions and wording
+12,5,77,11,lecs105.pdf,11,12-05-01 12-05-02 12-05-03,Check omissions and wording
+12,5,78,12,lecs105.pdf,20,12-05-01 12-05-02 12-05-03,Check omissions and wording
+12,5,79,13,lecs105.pdf,17,12-05-01 12-05-02 12-05-03,Check omissions and wording
+12,5,80,14,lecs105.pdf,21,12-05-01 12-05-02 12-05-03,Check omissions and wording
+12,6,81,1,lecs106.pdf,13,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,6,82,2,lecs106.pdf,21,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,6,83,3,lecs106.pdf,13,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,6,84,4,lecs106.pdf,7,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,6,85,5,lecs106.pdf,20,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,6,86,6,lecs106.pdf,22,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,6,87,7,lecs106.pdf,16,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,6,88,8,lecs106.pdf,20,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,6,89,9,lecs106.pdf,0,12-06-01 12-06-02 12-06-03,Editorial note: द्विआधारी खोज के लिए पहले और अंतिम सूचकांक से मध्य तय करें। न मिलने पर मध्य का स्थान भी खोज से हटाएँ। प्रयोग 12-06-02।
+12,6,90,10,lecs106.pdf,23,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,6,91,11,lecs106.pdf,6,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,6,92,12,lecs106.pdf,9,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,6,93,13,lecs106.pdf,21,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,6,94,14,lecs106.pdf,23,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,6,95,15,lecs106.pdf,19,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,6,96,16,lecs106.pdf,15,12-06-01 12-06-02 12-06-03,Check omissions and wording
+12,7,97,1,lecs107.pdf,13,12-07-01,Check omissions and wording
+12,7,98,2,lecs107.pdf,20,12-07-01,Check omissions and wording
+12,7,99,3,lecs107.pdf,24,12-07-01,Check omissions and wording
+12,7,100,4,lecs107.pdf,19,12-07-01,Check omissions and wording
+12,7,101,5,lecs107.pdf,22,12-07-01,Check omissions and wording
+12,7,102,6,lecs107.pdf,26,12-07-01,Check omissions and wording
+12,7,103,7,lecs107.pdf,29,12-07-01,Check omissions and wording
+12,7,104,8,lecs107.pdf,21,12-07-01,Check omissions and wording
+12,7,105,9,lecs107.pdf,24,12-07-01,Check omissions and wording
+12,7,106,10,lecs107.pdf,18,12-07-01,Check omissions and wording
+12,7,107,11,lecs107.pdf,13,12-07-01,Check omissions and wording
+12,7,108,12,lecs107.pdf,21,12-07-01,Check omissions and wording
+12,7,109,13,lecs107.pdf,22,12-07-01,Check omissions and wording
+12,7,110,14,lecs107.pdf,4,12-07-01,Check omissions and wording
+12,8,111,1,lecs108.pdf,9,,Check omissions and wording
+12,8,112,2,lecs108.pdf,29,,Check omissions and wording
+12,8,113,3,lecs108.pdf,19,,Check omissions and wording
+12,8,114,4,lecs108.pdf,18,,Check omissions and wording
+12,8,115,5,lecs108.pdf,22,,Check omissions and wording
+12,8,116,6,lecs108.pdf,25,,Check omissions and wording
+12,8,117,7,lecs108.pdf,24,,Check omissions and wording
+12,8,118,8,lecs108.pdf,16,,Check omissions and wording
+12,8,119,9,lecs108.pdf,12,,Check omissions and wording
+12,8,120,10,lecs108.pdf,29,,Check omissions and wording
+12,8,121,11,lecs108.pdf,18,,Check omissions and wording
+12,8,122,12,lecs108.pdf,26,,Check omissions and wording
+12,8,123,13,lecs108.pdf,29,,Check omissions and wording
+12,8,124,14,lecs108.pdf,18,,Check omissions and wording
+12,8,125,15,lecs108.pdf,23,,Check omissions and wording
+12,8,126,16,lecs108.pdf,26,,Check omissions and wording
+12,8,127,17,lecs108.pdf,22,,Check omissions and wording
+12,8,128,18,lecs108.pdf,22,,Check omissions and wording
+12,8,129,19,lecs108.pdf,18,,Check omissions and wording
+12,8,130,20,lecs108.pdf,14,,Check omissions and wording
+12,9,131,1,lecs109.pdf,13,,Check omissions and wording
+12,9,132,2,lecs109.pdf,15,,Check omissions and wording
+12,9,133,3,lecs109.pdf,38,,Check omissions and wording
+12,9,134,4,lecs109.pdf,25,,Check omissions and wording
+12,9,135,5,lecs109.pdf,20,,Check omissions and wording
+12,9,136,6,lecs109.pdf,23,,Check omissions and wording
+12,9,137,7,lecs109.pdf,15,,Check omissions and wording
+12,9,138,8,lecs109.pdf,18,,Check omissions and wording
+12,9,139,9,lecs109.pdf,12,,Check omissions and wording
+12,9,140,10,lecs109.pdf,10,,Check omissions and wording
+12,9,141,11,lecs109.pdf,22,,Check omissions and wording
+12,9,142,12,lecs109.pdf,17,,Check omissions and wording
+12,9,143,13,lecs109.pdf,14,,Check omissions and wording
+12,9,144,14,lecs109.pdf,12,,Check omissions and wording
+12,9,145,15,lecs109.pdf,9,,Check omissions and wording
+12,9,146,16,lecs109.pdf,5,,Check omissions and wording
+12,9,147,17,lecs109.pdf,9,,Check omissions and wording
+12,9,148,18,lecs109.pdf,7,,Check omissions and wording
+12,9,149,19,lecs109.pdf,6,,Check omissions and wording
+12,9,150,20,lecs109.pdf,0,,"Editorial note: तीन विभागों के कर्मचारी चुनने की शर्त WHERE DeptId IN ('D01','D02','D04') है। यही चयन तीन बराबरी वाली शर्तों को OR से जोड़कर मिलता है। बोनस का NULL मान शून्य बोनस से अलग है।"
+12,9,151,21,lecs109.pdf,10,,Check omissions and wording
+12,9,152,22,lecs109.pdf,14,,Check omissions and wording
+12,9,153,23,lecs109.pdf,5,,Check omissions and wording
+12,9,154,24,lecs109.pdf,8,,Check omissions and wording
+12,9,155,25,lecs109.pdf,5,,Check omissions and wording
+12,9,156,26,lecs109.pdf,17,,Check omissions and wording
+12,9,157,27,lecs109.pdf,5,,Check omissions and wording
+12,9,158,28,lecs109.pdf,16,,Check omissions and wording
+12,9,159,29,lecs109.pdf,13,,Check omissions and wording
+12,9,160,30,lecs109.pdf,8,,Check omissions and wording
+12,9,161,31,lecs109.pdf,15,,Check omissions and wording
+12,9,162,32,lecs109.pdf,13,,Check omissions and wording
+12,9,163,33,lecs109.pdf,13,,Check omissions and wording
+12,9,164,34,lecs109.pdf,13,,Check omissions and wording
+12,9,165,35,lecs109.pdf,22,,Check omissions and wording
+12,9,166,36,lecs109.pdf,8,,Check omissions and wording
+12,9,167,37,lecs109.pdf,11,,Check omissions and wording
+12,9,168,38,lecs109.pdf,6,,Check omissions and wording
+12,9,169,39,lecs109.pdf,12,,Check omissions and wording
+12,9,170,40,lecs109.pdf,9,,Check omissions and wording
+12,9,171,41,lecs109.pdf,13,,Check omissions and wording
+12,9,172,42,lecs109.pdf,12,,Check omissions and wording
+12,9,173,43,lecs109.pdf,13,,Check omissions and wording
+12,9,174,44,lecs109.pdf,13,,Check omissions and wording
+12,9,175,45,lecs109.pdf,21,,Check omissions and wording
+12,9,176,46,lecs109.pdf,25,,Check omissions and wording
+12,9,177,47,lecs109.pdf,21,,Check omissions and wording
+12,9,178,48,lecs109.pdf,21,,Check omissions and wording
+12,9,179,49,lecs109.pdf,23,,Check omissions and wording
+12,9,180,50,lecs109.pdf,18,,Check omissions and wording
+12,10,181,1,lecs110.pdf,11,,Check omissions and wording
+12,10,182,2,lecs110.pdf,15,,Check omissions and wording
+12,10,183,3,lecs110.pdf,21,,Check omissions and wording
+12,10,184,4,lecs110.pdf,9,,Check omissions and wording
+12,10,185,5,lecs110.pdf,13,,Check omissions and wording
+12,10,186,6,lecs110.pdf,11,,Check omissions and wording
+12,10,187,7,lecs110.pdf,11,,Check omissions and wording
+12,10,188,8,lecs110.pdf,12,,Check omissions and wording
+12,10,189,9,lecs110.pdf,22,,Check omissions and wording
+12,10,190,10,lecs110.pdf,15,,Check omissions and wording
+12,10,191,11,lecs110.pdf,10,,Check omissions and wording
+12,10,192,12,lecs110.pdf,13,,Check omissions and wording
+12,10,193,13,lecs110.pdf,12,,Check omissions and wording
+12,10,194,14,lecs110.pdf,12,,Check omissions and wording
+12,10,195,15,lecs110.pdf,20,,Check omissions and wording
+12,10,196,16,lecs110.pdf,18,,Check omissions and wording
+12,10,197,17,lecs110.pdf,18,,Check omissions and wording
+12,10,198,18,lecs110.pdf,20,,Check omissions and wording
+12,10,199,19,lecs110.pdf,28,,Check omissions and wording
+12,10,200,20,lecs110.pdf,30,,Check omissions and wording
+12,10,201,21,lecs110.pdf,24,,Check omissions and wording
+12,10,202,22,lecs110.pdf,13,,Check omissions and wording
+12,11,203,1,lecs111.pdf,18,,Check omissions and wording
+12,11,204,2,lecs111.pdf,14,,Check omissions and wording
+12,11,205,3,lecs111.pdf,27,,Check omissions and wording
+12,11,206,4,lecs111.pdf,18,,Check omissions and wording
+12,11,207,5,lecs111.pdf,13,,Check omissions and wording
+12,11,208,6,lecs111.pdf,22,,Check omissions and wording
+12,11,209,7,lecs111.pdf,14,,Check omissions and wording
+12,11,210,8,lecs111.pdf,15,,Check omissions and wording
+12,11,211,9,lecs111.pdf,16,,Check omissions and wording
+12,11,212,10,lecs111.pdf,22,,Check omissions and wording
+12,11,213,11,lecs111.pdf,25,,Check omissions and wording
+12,11,214,12,lecs111.pdf,19,,Check omissions and wording
+12,11,215,13,lecs111.pdf,30,,Check omissions and wording
+12,11,216,14,lecs111.pdf,21,,Check omissions and wording
+12,11,217,15,lecs111.pdf,20,,Check omissions and wording
+12,11,218,16,lecs111.pdf,20,,Check omissions and wording
+12,11,219,17,lecs111.pdf,23,,Check omissions and wording
+12,11,220,18,lecs111.pdf,29,,Check omissions and wording
+12,11,221,19,lecs111.pdf,23,,Check omissions and wording
+12,11,222,20,lecs111.pdf,14,,Check omissions and wording
+12,12,223,1,lecs112.pdf,11,,Check omissions and wording
+12,12,224,2,lecs112.pdf,19,,Check omissions and wording
+12,12,225,3,lecs112.pdf,14,,Check omissions and wording
+12,12,226,4,lecs112.pdf,12,,Check omissions and wording
+12,12,227,5,lecs112.pdf,17,,Check omissions and wording
+12,12,228,6,lecs112.pdf,15,,Check omissions and wording
+12,12,229,7,lecs112.pdf,25,,Check omissions and wording
+12,12,230,8,lecs112.pdf,23,,Check omissions and wording
+12,12,231,9,lecs112.pdf,19,,Check omissions and wording
+12,12,232,10,lecs112.pdf,15,,Check omissions and wording
+12,12,233,11,lecs112.pdf,25,,Check omissions and wording
+12,12,234,12,lecs112.pdf,24,,Check omissions and wording
+12,12,235,13,lecs112.pdf,16,,Check omissions and wording
+12,12,236,14,lecs112.pdf,24,,Check omissions and wording
+12,12,237,15,lecs112.pdf,13,,Check omissions and wording
+12,12,238,16,lecs112.pdf,27,,Check omissions and wording
+12,12,239,17,lecs112.pdf,29,,Check omissions and wording
+12,12,240,18,lecs112.pdf,27,,Check omissions and wording
+12,13,241,1,lecs113.pdf,8,12-13-01,Check omissions and wording
+12,13,242,2,lecs113.pdf,26,12-13-01,Check omissions and wording
+12,13,243,3,lecs113.pdf,16,12-13-01,Check omissions and wording
+12,13,244,4,lecs113.pdf,19,12-13-01,Check omissions and wording
+12,13,245,5,lecs113.pdf,22,12-13-01,Check omissions and wording
+12,13,246,6,lecs113.pdf,17,12-13-01,Check omissions and wording
+12,13,247,7,lecs113.pdf,12,12-13-01,Check omissions and wording
+12,13,248,8,lecs113.pdf,0,12-13-01,Editorial note: मूल पुस्तक में नोट्स के लिए रिक्त पृष्ठ।

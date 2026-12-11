@@ -1,0 +1,6 @@
+*.jar
+__pycache__/
+.venv/
+kaksha.txt
+suchi.txt
+vidyarthi.bin
